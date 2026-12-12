@@ -3,6 +3,7 @@ import { LOCALES, href, LEGAL_PATHS } from "../lib/i18n";
 import { posts } from "../lib/blog";
 import { docs, docHref } from "../lib/docs";
 import { THEME_KEYS } from "../lib/themes";
+import { getCallsOffer } from "../lib/plans";
 
 const ROUTES = ["/", "/nova", "/store", "/store-studio", "/grow", "/ads", "/front-office", "/shops", "/services", "/switch", "/pricing", "/about", "/blog", "/contact", "/developers", "/templates", ...THEME_KEYS.map(k => `/templates/${k}`)];
 
@@ -21,11 +22,13 @@ const alternates = route => ({
   ]),
 });
 
-export default function sitemap() {
+export default async function sitemap() {
+  // Dakio Calls is listed only while a plan on sale includes it (app/[lang]/calls/page.js).
+  const routes = (await getCallsOffer("en")) ? [...ROUTES, "/calls"] : ROUTES;
   const lastModified = new Date("2026-07-29");
 
   const pages = LOCALES.flatMap(lang =>
-    ROUTES.map(route => ({
+    routes.map(route => ({
       url: abs(lang, route),
       lastModified,
       changeFrequency: route === "/blog" ? "weekly" : "monthly",

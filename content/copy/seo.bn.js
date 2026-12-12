@@ -27,6 +27,7 @@ const seo = {
     "/switch": "Dakio-তে আসুন",
     "/shops": "দোকানের জন্য",
     "/services": "সার্ভিসের জন্য",
+    "/calls": "Dakio Calls",
     "/pricing": "প্ল্যান ও দাম",
     "/about": "Dakio সম্পর্কে",
     "/blog": "ব্লগ",

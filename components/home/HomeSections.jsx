@@ -52,7 +52,7 @@ function Icon({ name }) {
 
 /* ---------------- 1 · Hero ---------------- */
 
-export function Hero({ c, lang, L, head = null }) {
+export function Hero({ c, lang, L, head = null, stage = null }) {
   const h = c.hero;
   return (
     <div className="hm-wrap hm-hero-wrap">
@@ -84,9 +84,9 @@ export function Hero({ c, lang, L, head = null }) {
             <div className="hm-under">{h.under}</div>
           </div>
         </div>
-        {/* Nova's machine: a chat becoming an order or a booking (NovaMachine.jsx). */}
+        {/* Nova's machine: a chat becoming an order or a booking (NovaMachine.jsx); /calls puts its call film here. */}
         <div className="hm-hero-stage">
-          <NovaMachine m={c.machine} chat={c.chat} dark />
+          {stage || <NovaMachine m={c.machine} chat={c.chat} dark />}
         </div>
       </div>
     </div>

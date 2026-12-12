@@ -4,6 +4,7 @@
 
 import "../home.css";
 import "../pricing.css";
+import "../calls.css";
 import { Nav, Footer } from "../../components/Chrome";
 import Reveal from "../../components/Reveal";
 import LogoDefs from "../../components/Logo";
@@ -15,10 +16,14 @@ import { href, languageAlternates } from "../../lib/i18n";
 import { type } from "../../lib/type";
 import homeEn, { MARQUEE as MARQUEE_EN } from "../../content/copy/home.en";
 import homeBn, { MARQUEE as MARQUEE_BN } from "../../content/copy/home.bn";
-import { getHomePricing, getJsonLdOffers } from "../../lib/plans";
+import { getHomePricing, getJsonLdOffers, getCallsOffer } from "../../lib/plans";
+import { CallsBand } from "../../components/calls/CallsSections";
+import callsEn from "../../content/copy/calls.en";
+import callsBn from "../../content/copy/calls.bn";
 
 const COPY = { en: homeEn, bn: homeBn };
 const MARQUEE = { en: MARQUEE_EN, bn: MARQUEE_BN };
+const CALLS = { en: callsEn, bn: callsBn };
 
 // The pricing strip and the JSON-LD offers read live prices from the API (see
 // lib/plans.js), so this page revalidates instead of being frozen at build time.
@@ -39,7 +44,7 @@ export default async function Home({ params }) {
   const c = COPY[lang] || COPY.en;
   const T = type(lang);
   const L = p => href(lang, p);
-  const [pricing, offers] = await Promise.all([getHomePricing(lang), getJsonLdOffers(lang)]);
+  const [pricing, offers, calls] = await Promise.all([getHomePricing(lang), getJsonLdOffers(lang), getCallsOffer(lang)]);
 
   return (
     <AudienceRoot initial="both">
@@ -54,6 +59,8 @@ export default async function Home({ params }) {
       <TemplatesBand lang={lang} L={L} T={T} />
       <Contrast c={c} />
       <Parts c={c} L={L} />
+      {/* Dakio Calls, once a plan on sale includes it (DAKIO_CALLS_PREMIUM_PLAN.md cut 6) */}
+      {calls ? <CallsBand x={(CALLS[lang] || CALLS.en).home} L={L} /> : null}
       <Flow c={c} />
       <Setup c={c} />
       <Charge c={c} />

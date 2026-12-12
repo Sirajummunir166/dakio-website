@@ -29,6 +29,7 @@ const seo = {
     "/switch": "Switch to Dakio",
     "/shops": "For shops",
     "/services": "For services",
+    "/calls": "Dakio Calls",
     "/pricing": "Pricing",
     "/about": "About",
     "/blog": "Blog",
