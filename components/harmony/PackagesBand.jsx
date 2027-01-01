@@ -1,5 +1,5 @@
-// The packages on /shops, in place of the old plan table. /services keeps the
-// old table until the owner decides how the 5% works for bookings.
+// The two packages on /shops and /services. `services` swaps in the words for a
+// business that takes bookings (copy `services` in content/copy/harmony.<lang>.js).
 
 import Link from "next/link";
 import "../../app/harmony.css";
@@ -9,8 +9,12 @@ import { HarmonyRoot } from "./core";
 import { PackageCards } from "./Packages";
 import { Head } from "./Page";
 
-export default async function PackagesBand({ lang }) {
-  const c = harmonyCopy(lang), x = c.home.plans;
+export default async function PackagesBand({ lang, services = false }) {
+  const base = harmonyCopy(lang), s = base.services;
+  const c = services
+    ? { ...base, start: s.start, pricing: { ...base.pricing, startPlan: { ...base.pricing.startPlan, ...s.startPlan }, business: { ...base.pricing.business, ...s.business } } }
+    : base;
+  const x = services ? s.plans : base.home.plans;
   const pack = await getPackages(lang);
   return (
     <HarmonyRoot lang={lang}>

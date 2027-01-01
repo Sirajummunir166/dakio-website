@@ -157,6 +157,22 @@ const copy = {
     end: { h2: "The team is ready. What are you selling?" },
   },
 
+  // The same two packages in the words of a service business (/services). The 5%
+  // is on product orders only; nothing is said here about a fee on bookings.
+  services: {
+    plans: { h2: "Which plan is yours?", lead: "Start without a monthly fee. When work grows, take Business.", link: "See the pricing in full" },
+    start: "Get started",
+    startPlan: {
+      sub: "If you sell products too, 5% of the product price, only when an order we brought is delivered.",
+      items: ["A booking website, calendar and inbox", "Dakio Harmony, the whole AI team", "{credits} free credits to begin", "Posts, ad drafts and chat replies free up to a limit", "Buy credits for extra designs, {packQty} for {packPrice}"],
+    },
+    business: {
+      subYear: "{total} once a year. No commission.",
+      zero: ["0% commission", ", if you sell products too"],
+      items: ["{credits} credits a month", "{minutes} minutes of calls with Nova a month", "Up to {users} staff, each with a login", "Nova follows up by itself with clients who go quiet"],
+    },
+  },
+
   pricing: {
     meta: {
       title: "Dakio pricing | We earn when your orders come",

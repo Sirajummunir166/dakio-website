@@ -159,6 +159,22 @@ const copy = {
     end: { h2: "টিম তৈরি। আপনার পণ্যটা বলুন।" },
   },
 
+  // The same two packages in the words of a service business (/services). The 5%
+  // is on product orders only; nothing is said here about a fee on bookings.
+  services: {
+    plans: { h2: "কোন প্ল্যানটা আপনার জন্য?", lead: "মাসিক ফি ছাড়াই শুরু করুন। কাজ বাড়লে Business নিন।", link: "দাম বিস্তারিত দেখুন" },
+    start: "শুরু করুন",
+    startPlan: {
+      sub: "পণ্যও বিক্রি করলে, আমাদের আনা অর্ডার ডেলিভার হলে তবেই পণ্যের দামের 5%।",
+      items: ["বুকিংয়ের ওয়েবসাইট, ক্যালেন্ডার আর ইনবক্স", "Dakio Harmony, পুরো AI টিম", "শুরুতে {credits} ক্রেডিট ফ্রি", "পোস্ট, বিজ্ঞাপনের ড্রাফট আর চ্যাটের উত্তর একটা সীমা পর্যন্ত ফ্রি", "বাড়তি ডিজাইনের জন্য ক্রেডিট কেনা যায়, {packQty} ক্রেডিট {packPrice}"],
+    },
+    business: {
+      subYear: "বছরে একবারে {total}। কোনো কমিশন নেই।",
+      zero: ["কমিশন 0%", ", পণ্যও বিক্রি করলে"],
+      items: ["মাসে {credits} ক্রেডিট", "মাসে {minutes} মিনিট Nova-র কল", "{users} জন পর্যন্ত স্টাফ, প্রত্যেকের আলাদা লগইন", "চুপ হয়ে যাওয়া ক্লায়েন্টকে Nova নিজে থেকেই ফলো-আপ করে"],
+    },
+  },
+
   pricing: {
     meta: {
       title: "Dakio প্ল্যান ও দাম | অর্ডার এলে তবেই আমাদের টাকা",

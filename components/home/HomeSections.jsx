@@ -13,9 +13,7 @@ import RunWalk from "./RunWalk";
 import ChatDemo from "./ChatDemo";
 import NovaMachine from "./NovaMachine";
 import AppScreens from "./AppScreens";
-import HomePlans from "./HomePlans";
-import FreeLine from "../pricing/FreeLine";
-import { REGISTER_URL, DEMO_URL } from "../../lib/urls";
+import { REGISTER_URL } from "../../lib/urls";
 
 function Arrow({ size = 15 }) {
   return (
@@ -403,31 +401,6 @@ export function Charge({ c }) {
           ))}
         </div>
       </div>
-    </section>
-  );
-}
-
-/* ---------------- 7 · Pricing ---------------- */
-
-export function Pricing({ c, pricing, T, L }) {
-  const x = c.pricing;
-  return (
-    <section id="plans" className="hm-wrap hm-sec" data-reveal>
-      <div className="hm-head">
-        <div className="hm-kicker">{x.kicker}</div>
-        <h2 className="hm-h2">{x.h2}</h2>
-        <p className="hm-lead-dark" data-show="shop-only">{x.sub.shop}</p>
-        <p className="hm-lead-dark" data-show="svc-only">{x.sub.svc}</p>
-        <p className="hm-lead-dark" data-show="both-only">{x.sub.both}</p>
-      </div>
-      <HomePlans pricing={pricing} T={T} />
-      <p className="hm-note hm-center">
-        <Link href={L("/pricing")} className="hm-link">{x.footLink} <Arrow size={13} /></Link>
-      </p>
-      <FreeLine free={pricing.free} T={T} />
-      {pricing.demo && (
-        <p className="hm-note hm-center"><a href={DEMO_URL} className="hm-link">{pricing.demo} <Arrow size={13} /></a></p>
-      )}
     </section>
   );
 }
