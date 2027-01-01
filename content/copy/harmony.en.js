@@ -158,12 +158,12 @@ const copy = {
   },
 
   // The same two packages in the words of a service business (/services). The 5%
-  // is on product orders only; nothing is said here about a fee on bookings.
+  // is on product orders only; bookings carry no fee (owner, 2027-01-01).
   services: {
-    plans: { h2: "Which plan is yours?", lead: "Start without a monthly fee. When work grows, take Business.", link: "See the pricing in full" },
+    plans: { h2: "Which plan is yours?", lead: "No monthly fee, and no fee on bookings. When work grows, take Business.", link: "See the pricing in full" },
     start: "Get started",
     startPlan: {
-      sub: "If you sell products too, 5% of the product price, only when an order we brought is delivered.",
+      sub: "No fee on bookings, however many come. If you sell products too, it is 5% only when an order we brought is delivered.",
       items: ["A booking website, calendar and inbox", "Dakio Harmony, the whole AI team", "{credits} free credits to begin", "Posts, ad drafts and chat replies free up to a limit", "Buy credits for extra designs, {packQty} for {packPrice}"],
     },
     business: {
@@ -212,6 +212,7 @@ const copy = {
         { ads: "Nova took the order in the chat, and it was delivered", s: "A {of} product", of: 800 },
         { ads: "Your own customer, an order you wrote yourself", s: "Whatever it is worth", of: 0 },
         { ads: "The customer refused it and it came back", s: "Wherever it came from", of: 0 },
+        { ads: "A booking for your service", s: "However many come", of: 0 },
         { ads: "Delivery charge", s: "We count the product price only", of: 0 },
       ],
     },

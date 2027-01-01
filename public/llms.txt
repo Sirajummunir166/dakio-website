@@ -16,7 +16,7 @@ The full guide, with every part of the app, the shop and service modules, all 35
 - [Ads Studio](https://dakio.io/ads): Pick a product, get an editable ad in three sizes, static and motion.
 - [Switch](https://dakio.io/switch): Move from Shopify to Dakio in one weekend.
 - [Developers](https://dakio.io/developers): @dakio/sdk to build your own React or Next.js storefront on Dakio's backend.
-- [Pricing](https://dakio.io/pricing): Two packages. Start: no monthly fee, 5% of the product price when an order Dakio brought is delivered. Business: a monthly price, no commission.
+- [Pricing](https://dakio.io/pricing): Two packages. Start: no monthly fee, 5% of the product price when an order Dakio brought is delivered, and no fee on bookings. Business: a monthly price, no commission.
 
 ## Languages
 

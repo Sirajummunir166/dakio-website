@@ -104,7 +104,7 @@ Dakio has two packages, Start and Business. In Bangla, Start is called "শু�
 
 **Start**: no monthly fee.
 - Dakio takes 5% of the product price, and only when an order the team brought is delivered. That means an order from our post or ad, or one Nova took in the chat, and it includes an old customer who orders in Nova's chat.
-- No fee on the delivery charge, on an order that came back, or on an order the owner wrote. No orders, no fee.
+- No fee on a booking for a service, on the delivery charge, on an order that came back, or on an order the owner wrote. No orders, no fee.
 - It includes the website, inbox, couriers, accounts and all of Dakio Harmony, the AI team. A new store gets 3,000 free credits once. Everyday posts, ad drafts and chat replies are free up to a limit; credits for extra designs can be bought.
 - The fees come as one bill at the end of the month, paid by bKash or card, with every order listed. If it is not paid, the team stops working and the shop stays open.
 
@@ -112,7 +112,7 @@ Dakio has two packages, Start and Business. In Bangla, Start is called "শু�
 {{PRICING}}
 
 - Which one fits: Start while the shop is small, Business when orders grow. An owner can go back from Business to Start.
-- If a service business asks how the 5% works for bookings, do not guess: offer leave_request.
+- For a service business: bookings carry no fee, however many come, also the ones Nova takes in the chat. The 5% is only for products they sell as well.
 
 - Courier charges are at the courier's own rate, in both packages.
 - Compared with payroll: a shop manager costs fifteen thousand taka a month or more and works ten hours a day; Nova works all day and all night.
