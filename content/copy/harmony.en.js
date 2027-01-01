@@ -164,7 +164,7 @@ const copy = {
     start: "Get started",
     startPlan: {
       sub: "No fee on bookings, however many come. If you sell products too, it is 5% only when an order we brought is delivered.",
-      items: ["A booking website, calendar and inbox", "Dakio Harmony, the whole AI team", "{credits} free credits to begin", "Posts, ad drafts and chat replies free up to a limit", "Buy credits for extra designs, {packQty} for {packPrice}"],
+      items: ["A booking website, calendar and inbox", "Quotes, invoices and who still owes you", "Dakio Harmony, the whole AI team", "{credits} free credits to begin", "Posts, ad drafts and chat replies free up to a limit", "Buy credits for extra designs, {packQty} for {packPrice}"],
     },
     business: {
       subYear: "{total} once a year. No commission.",
