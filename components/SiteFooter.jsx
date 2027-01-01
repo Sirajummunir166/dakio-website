@@ -16,6 +16,7 @@ import { type } from "../lib/type";
 const MONO = "var(--dk-font-mono), monospace";
 
 const PRODUCT_LINKS = [
+  ["harmony", "/harmony"],
   ["nova", "/nova"],
   ["store", "/store"],
   ["studio", "/store-studio"],

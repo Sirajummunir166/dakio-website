@@ -6,7 +6,8 @@ The full guide, with every part of the app, the shop and service modules, all 35
 
 ## Pages
 
-- [Home](https://dakio.io/): Run your whole business from one app, with Nova, an AI CEO, built in.
+- [Home](https://dakio.io/): You run the shop, Dakio brings the orders: how Nova and its team take a product to a delivered order.
+- [Dakio Harmony](https://dakio.io/harmony): The team of nine AI Agents (Nova, Sales, Finance, Marketing, Social, Ads, Customer, Stock, Research), what each does and never does, and where the owner's yes is needed.
 - [For shops](https://dakio.io/shops): Missed messages, fake orders, couriers, repeat buyers, profit, a website and selling without stock, each answered with a real app screen.
 - [For services](https://dakio.io/services): Missed bookings, no shows, the team's day, getting paid, client pages and enquiries, each answered with a real app screen.
 - [Nova](https://dakio.io/nova): Nova is the AI CEO of your business: it answers customers, books clients, takes orders and follows up, inside the limits you set.
@@ -15,7 +16,7 @@ The full guide, with every part of the app, the shop and service modules, all 35
 - [Ads Studio](https://dakio.io/ads): Pick a product, get an editable ad in three sizes, static and motion.
 - [Switch](https://dakio.io/switch): Move from Shopify to Dakio in one weekend.
 - [Developers](https://dakio.io/developers): @dakio/sdk to build your own React or Next.js storefront on Dakio's backend.
-- [Pricing](https://dakio.io/pricing): Plans with Nova included on every tier, no hidden fees.
+- [Pricing](https://dakio.io/pricing): Two packages for shops. Start: no monthly fee, 5% of the product price when an order Dakio brought is delivered. Business: a monthly price, no commission.
 
 ## Languages
 

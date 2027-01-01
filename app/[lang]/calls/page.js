@@ -1,6 +1,6 @@
 // Dakio Calls (DAKIO_CALLS_PREMIUM_PLAN.md cut 6): the hero with the call film,
 // four angles answered by real app screens, the plans, questions and the close.
-// Shown only while a plan on sale includes calls (lib/plans.js getCallsOffer);
+// Shown only while Business includes calls (lib/plans.js getCallsOffer);
 // before that the page is not found, so the site never sells what a store
 // cannot buy yet.
 
@@ -20,6 +20,7 @@ import CallFilm from "../../../components/calls/CallFilm";
 import { CallsPlans } from "../../../components/calls/CallsSections";
 import { href, languageAlternates } from "../../../lib/i18n";
 import { getCallsOffer } from "../../../lib/plans";
+import { harmonyCopy } from "../../../lib/harmonyPackages";
 import homeEn from "../../../content/copy/home.en";
 import homeBn from "../../../content/copy/home.bn";
 import callsEn from "../../../content/copy/calls.en";
@@ -48,6 +49,8 @@ export default async function CallsPage({ params }) {
   const c = HOME[lang] || HOME.en;
   const x = CALLS[lang] || CALLS.en;
   const L = p => href(lang, p);
+  const names = harmonyCopy(lang).pricing;
+  const packages = { start: { name: names.startPlan.name, minutes: 0 }, business: { name: names.business.name, minutes: offer.minutes } };
 
   return (
     <AudienceRoot initial="shop" switchable={false}>
@@ -55,9 +58,9 @@ export default async function CallsPage({ params }) {
       <Reveal />
       <LogoDefs mkId="mk" wmId="wm" />
       <Nav lang={lang} route={ROUTE} active="calls" style={{ position: "sticky", top: 0, zIndex: 60 }} />
-      <Hero c={c} lang={lang} L={L} head={x.hero} stage={<CallFilm f={x.film} />} />
+      <Hero c={c} lang={lang} L={L} head={{ ...x.hero, under: harmonyCopy(lang).home.under }} stage={<CallFilm f={x.film} />} />
       <Angles x={x.angles} />
-      <CallsPlans x={x.plans} offer={offer} L={L} />
+      <CallsPlans x={x.plans} offer={packages} L={L} />
       <Faq c={{ faq: x.faq }} />
       <Closing c={c} heading={x.closing} />
       <Footer lang={lang} />

@@ -81,7 +81,7 @@ export function Hero({ c, lang, L, head = null, stage = null }) {
               <StartLink href={REGISTER_URL} className="hm-btn hm-btn-lime">{h.cta} <Arrow /></StartLink>
               <Link href={L("/nova")} className="hm-btn hm-btn-ghost">{h.second}</Link>
             </div>
-            <div className="hm-under">{h.under}</div>
+            <div className="hm-under">{head?.under || h.under}</div>
           </div>
         </div>
         {/* Nova's machine: a chat becoming an order or a booking (NovaMachine.jsx); /calls puts its call film here. */}

@@ -248,6 +248,7 @@ export default function SiteNav({
           <Link href={L("/shops")} className="hv-ink" style={link("shops")}>{c.shops}</Link>
           <Link href={L("/services")} className="hv-ink" style={link("services")}>{c.services}</Link>
           <Link href={L("/templates")} className="hv-ink" style={link("templates")}>{c.templates}</Link>
+          <Link href={L("/harmony")} className="hv-ink" style={link("harmony")}>{c.harmony}</Link>
           <Link href={L("/nova")} className="hv-ink" style={link("nova")}>{c.nova}</Link>
           <Link href={L("/pricing")} className="hv-ink" style={link("pricing")}>{c.pricing}</Link>
         </div>
@@ -312,6 +313,7 @@ export default function SiteNav({
               { key: "shops", p: "/shops", label: c.shops },
               { key: "services", p: "/services", label: c.services },
               { key: "templates", p: "/templates", label: c.templates },
+              { key: "harmony", p: "/harmony", label: c.harmony },
               { key: "nova", p: "/nova", label: c.nova },
               { key: "pricing", p: "/pricing", label: c.pricing },
             ].map(r => (

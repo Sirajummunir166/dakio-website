@@ -16,6 +16,7 @@ export const MONO_LABELS = {
 const chrome = {
   nav: {
     explore: "Explore",
+    harmony: "Harmony",
     nova: "Nova",
     switch: "Switch to Dakio",
     shops: "For shops",
@@ -86,6 +87,7 @@ const chrome = {
   footer: {
     tagline: "Your whole business in one app, with Nova as your AI CEO.",
     product: {
+      harmony: "Dakio Harmony, your team",
       nova: "Nova, your AI CEO",
       store: "The Complete Store",
       studio: "Store Studio",

@@ -1,8 +1,7 @@
 // The Explore menu's fourth column (SiteNav).
 //
 // Before the visitor points at anything it asks which business they run and
-// sends them to /shops or /services, with the home chat demo as the third way
-// in. On hover of a menu row it shows that row's real app screen (public/app)
+// sends them to /shops or /services, with the inbox page as the third way in. On hover of a menu row it shows that row's real app screen (public/app)
 // and the one line under it. Rows without a screen yet show their line alone.
 //
 // Light on purpose: the dark pill with Nova's glowing ball is kept for the
@@ -31,7 +30,7 @@ export default function NavCard({ it, c, T, L, dest }) {
         <div style={{ fontSize: 12.5, color: "#5B5E50", lineHeight: 1.5, marginBottom: 4, ...T.chip }}>{s.body}</div>
         <Link href={L("/shops")} className="hv-up1" style={{ ...choice, ...T.label }}>{s.shops} <Arrow /></Link>
         <Link href={L("/services")} className="hv-up1" style={{ ...choice, ...T.label }}>{s.services} <Arrow /></Link>
-        <Link href={`${L("/")}#chat`} className="hv-ink" style={{ display: "inline-flex", alignItems: "center", gap: 6, marginTop: 4, fontSize: 12, fontWeight: 700, color: "#3E7A45", ...T.label }}>{s.chat} <Arrow /></Link>
+        <Link href={L("/front-office")} className="hv-ink" style={{ display: "inline-flex", alignItems: "center", gap: 6, marginTop: 4, fontSize: 12, fontWeight: 700, color: "#3E7A45", ...T.label }}>{s.chat} <Arrow /></Link>
       </div>
     );
   }

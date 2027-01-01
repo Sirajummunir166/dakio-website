@@ -17,8 +17,12 @@ export const OG_KICKER = "DAKIO · ONE APP TO RUN YOUR BUSINESS";
 
 const CLAIMS = {
   "/": {
-    en: "Run your whole business from one app, with an AI CEO.",
-    bn: "পুরো ব্যবসা এক অ্যাপে, সাথে AI সিইও।",
+    en: "You run the shop. Dakio brings the orders.",
+    bn: "আপনি পণ্য সামলান। অর্ডার এনে দেবে Dakio।",
+  },
+  "/harmony": {
+    en: "A team of nine, for your shop.",
+    bn: "নয়জনের একটা টিম, আপনার দোকানের জন্য।",
   },
   "/shops": {
     en: "Run your online shop from one app.",
@@ -65,8 +69,8 @@ const CLAIMS = {
     bn: "এক উইকেন্ডেই Shopify ছেড়ে আসুন।",
   },
   "/pricing": {
-    en: "Plans for every business. AI CEO included.",
-    bn: "সব ব্যবসার জন্য প্ল্যান। সাথে AI সিইও।",
+    en: "We earn when your orders come.",
+    bn: "অর্ডার এলে তবেই আমাদের টাকা।",
   },
   "/about": {
     en: "Built in Bangladesh by Digidhaka.",

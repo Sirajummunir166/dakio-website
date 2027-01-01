@@ -11,15 +11,16 @@ const seo = {
     "One app for shops and service businesses, with Nova, an AI CEO: website, inbox, orders, bookings, customer pages and money. In Bangladesh, bKash, Nagad, couriers and cash on delivery are built in.",
 
   // FALLBACK ONLY — the emitted offers come from the live catalogue
-  // (lib/plans.js#getJsonLdOffers). The withdrawn Starter tier is gone: a
+  // (lib/harmonyPackages.js#getPackageOffers). The withdrawn Starter tier is gone: a
   // schema.org Offer at price 0 is a rich-result promise Google keeps showing.
   offers: [
-    { name: "Growth", price: "2990", priceCurrency: "BDT", description: "৳2,990/month · Nova Operator, 5,000 Nova credits/month, Grow Suite, Supplier Network." },
-    { name: "Business", price: "6990", priceCurrency: "BDT", description: "৳6,990/month · Nova with voice, 15,000 Nova credits/month, voice minutes, playbooks." },
+    { name: "Start", price: "0", priceCurrency: "BDT", description: "No monthly fee. 5% of the product price when an order Dakio brought is delivered." },
+    { name: "Business", price: "6990", priceCurrency: "BDT", description: "৳6,990/month, or ৳59,880 once a year. No commission on any order." },
   ],
 
   pageNames: {
     "/": "Home",
+    "/harmony": "Dakio Harmony",
     "/nova": "Nova",
     "/store": "The Complete Store",
     "/store-studio": "Store Studio",
@@ -37,13 +38,6 @@ const seo = {
     "/developers": "Developers",
     "/templates": "Templates",
   },
-
-  pricingFaq: [
-    ["Why not unlimited AI?", "Nova does real work on real compute — unlimited would mean either fake AI or hidden throttling. We'd rather sell you an honest meter with receipts than a soft lie."],
-    ["What happens when my credits run out?", "Nova warns you before they do. When the plan’s credits are used and you have no pack, Nova’s own work (posts, the brief, follow-ups) rests first and customers still get replies for a short while. After that, new messages wait and are answered once you top up (৳250 / 2,500 credits) or the month resets. Nothing is lost, and you can reply by hand the whole time."],
-    ["What do couriers cost?", "Per-delivery, passed through at the courier's rate (Steadfast, Pathao, RedX) on every plan — we don't mark up shipping."],
-    ["I'm not in Bangladesh. Can I use Dakio?", "Yes. Outside Bangladesh you pay in US dollars by card or PayPal. Your inbox, Nova, bookings and customer records work everywhere today; the online store checkout and courier partners are Bangladesh only for now and come to more countries next."],
-  ],
 
   switchFaq: [
     ["Will my Google ranking break?", "No — every old URL gets a permanent redirect to its new home, and your domain stays yours. Rankings follow the redirects."],

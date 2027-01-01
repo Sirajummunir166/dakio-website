@@ -5,11 +5,11 @@ import { docs, docHref } from "../lib/docs";
 import { THEME_KEYS } from "../lib/themes";
 import { getCallsOffer } from "../lib/plans";
 
-const ROUTES = ["/", "/nova", "/store", "/store-studio", "/grow", "/ads", "/front-office", "/shops", "/services", "/switch", "/pricing", "/about", "/blog", "/contact", "/developers", "/templates", ...THEME_KEYS.map(k => `/templates/${k}`)];
+const ROUTES = ["/", "/harmony", "/nova", "/store", "/store-studio", "/grow", "/ads", "/front-office", "/shops", "/services", "/switch", "/pricing", "/about", "/blog", "/contact", "/developers", "/templates", ...THEME_KEYS.map(k => `/templates/${k}`)];
 
 const priority = route => {
   if (route === "/") return 1;
-  if (route === "/switch" || route === "/pricing" || route === "/store") return 0.9;
+  if (route === "/harmony" || route === "/switch" || route === "/pricing" || route === "/store") return 0.9;
   return 0.8;
 };
 

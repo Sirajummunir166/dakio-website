@@ -8,6 +8,7 @@
 const chrome = {
   nav: {
     explore: "ঘুরে দেখুন",
+    harmony: "Harmony টিম",
     nova: "Nova",
     switch: "Dakio-তে আসুন",
     shops: "দোকানের জন্য",
@@ -74,6 +75,7 @@ const chrome = {
   footer: {
     tagline: "পুরো ব্যবসা এক অ্যাপে, সাথে আপনার AI সিইও Nova।",
     product: {
+      harmony: "Dakio Harmony, আপনার টিম",
       nova: "Nova, আপনার AI সিইও",
       store: "The Complete Store",
       studio: "Store Studio",
