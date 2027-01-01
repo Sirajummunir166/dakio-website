@@ -33,13 +33,12 @@ export default async function Home({ params }) {
 
   return (
     <Page lang={lang} route="/" active="home" offers={offers}>
-      <section className="hero dark"><div className="w">
+      <section className="hero fit dark"><div className="w">
         <div className="htop">
           <div><div className="bdg"><i />{c.badge}</div><h1>{x.h1[0]}<br /><span className="lime">{x.h1[1]}</span></h1></div>
           <div className="act">
             <p className="lead"><Ads on={x.lead.ads} off={x.lead.soon} /> {x.lead.fee}</p>
             <div className="cta"><a className="btn b-l" href={FREE_URL}>{c.start}</a><Link className="btn b-g" href={L("/harmony")}>{x.second}</Link></div>
-            <p className="under">{x.under}</p>
           </div>
         </div>
         <Film lang={lang} copy={c.film} names={c.names} product={c.products.nagra} />

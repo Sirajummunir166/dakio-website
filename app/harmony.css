@@ -76,7 +76,6 @@
 .hx .bdg i { width:8px; height:8px; border-radius:50%; background:var(--lime) }
 .hx .act { display:grid; gap:22px }
 .hx .cta { display:flex; flex-wrap:wrap; gap:12px }
-.hx .under { font-size:14px; color:#A6AA97 }
 .hx .film { margin-top:32px; border-radius:32px; background:#1A1E13; border:1px solid rgba(255,255,255,.07); padding:22px 28px 24px; position:relative }
 .hx .fbar { display:flex; align-items:center; gap:14px; min-height:40px }
 .hx .fbar p { flex:1; font-size:14px; color:#A6AA97 }
@@ -369,6 +368,92 @@
   .hx .day { grid-template-columns:minmax(0,1fr); padding:22px 18px; gap:22px }
   .hx .day li { font-size:16px }
   .hx .prf { gap:28px }
+}
+
+/* In the home hero solid lime means one thing: press here to open a store. The
+   order bags, the steps, the line and the badge are cream and grey, so none of
+   them looks like a button. Nova's own face keeps its colour. */
+.hx .fit .bdg { border-color:rgba(255,255,255,.16); color:#D9DCCD }
+.hx .fit .bags i.on { background:#E9E6D9; color:var(--ink2) }
+.hx .fit .nd.ok .ic { background:#434A37; color:#E9E6D9 }
+.hx .fit .nd.cur .ic { background:#E9E6D9; color:var(--ink2) }
+.hx .fit .nd .f:before { background:#F4F2EA }
+.hx .fit .nd.cur .f:before { opacity:.2 }
+.hx .fit .wire .on { stroke:rgba(233,230,217,.42) }
+.hx .fit .wire .go { stroke:#E9E6D9 }
+.hx .fit .dots .on i { background:#E9E6D9 }
+.hx .fit .yes .btn { background:none; color:var(--ink2); border:1.5px solid rgba(26,29,18,.3) }
+.hx .fit .yes .btn:hover { background:#F4F2EA }
+
+/* The heroes of home and /harmony on a computer: headline and the whole film (or
+   team card) in one screen, under the menu. The film takes what the headline leaves; its parts shrink with the
+   window's height, and below 640px of height the page simply scrolls. */
+@media(min-width:901px) {
+  .hx .fit { --nd:clamp(46px,8.2svh,72px); --gap:clamp(12px,2.8svh,32px); height:clamp(556px,calc(100svh - 84px),880px); padding:clamp(16px,4svh,44px) 0 clamp(12px,2.4svh,28px) }
+  .hx .fit>.w { height:100%; display:flex; flex-direction:column }
+  .hx .fit .bdg { margin-bottom:clamp(8px,1.8svh,18px) }
+  .hx .fit .act { gap:clamp(10px,2.2svh,22px) }
+  /* The headline gets the wider column and a size that keeps each of its two lines
+     whole (the longest is about 11.9 times its font size). */
+  .hx .fit .htop { grid-template-columns:minmax(0,1.45fr) minmax(0,.95fr); gap:32px }
+  .hx .fit h1 { font-size:clamp(34px,min((100vw - 120px) * .05,7svh),56px) }
+  .hx .fit .film { margin-top:var(--gap); flex:1; min-height:0; display:flex; flex-direction:column; padding:clamp(8px,1.8svh,22px) 28px clamp(6px,1.4svh,18px) }
+  .hx .fit .rel { flex:none; height:calc(var(--nd) + 50px); margin:clamp(4px,1svh,10px) 0 0 }
+  .hx .fit .wire { height:calc((var(--nd) / 2 + 4px) * 2.1) }
+  .hx .fit .nd .f { width:var(--nd); height:var(--nd) }
+  .hx .fit .nd .ic { border-radius:calc(var(--nd) / 3) }
+  .hx .fit .sc { flex:1; min-height:0; height:auto }
+  .hx .fit .sl { padding:12px 30px; gap:clamp(6px,1.3svh,12px) }
+  .hx .fit .sl .say { font-size:clamp(21px,3.1svh,27px) }
+  .hx .fit .sr { padding:12px 20px; container-type:size }
+  .hx .fit .post { width:auto }
+  .hx .fit .post img { width:auto; height:min(250px,calc(100cqh - 4px)); aspect-ratio:4/5 }
+  .hx .fit .chat { max-width:460px; gap:clamp(5px,1svh,9px) }
+  .hx .fit .bub { max-width:400px }
+  .hx .fit .dots { margin-top:clamp(2px,.9svh,12px) }
+  .hx .team .pick { flex:none; margin-top:clamp(10px,3svh,36px) }
+  .hx .team .pick .f { width:clamp(44px,8svh,78px) }
+  .hx .team .pick button { padding:clamp(4px,.9svh,8px) 0; gap:clamp(5px,.9svh,8px) }
+  .hx .team .ag { flex:1; min-height:0; margin-top:clamp(8px,1.8svh,20px) }
+  .hx .team .agl { padding:12px 40px; gap:clamp(8px,1.9svh,18px) }
+  .hx .team .agl h2 { font-size:clamp(23px,3.6svh,32px) }
+  .hx .team .agl li { margin-bottom:clamp(3px,.9svh,9px) }
+  .hx .team .agr { padding:12px 28px; container-type:size }
+}
+@media(min-width:901px) and (max-height:840px) {
+  .hx .fit .bub { padding:7px 14px; font-size:14px; line-height:1.45 }
+}
+@media(min-width:901px) and (max-height:760px), (min-width:901px) and (max-width:1100px) {
+  .hx .fit .lead { font-size:16px; line-height:1.55 }
+  .hx .fit .btn { min-height:46px; padding:9px 22px }
+  .hx .fit .bub { padding:6px 13px; font-size:14px; line-height:1.4 }
+  .hx .fit .slip { padding:10px 18px; gap:3px; font-size:14px }
+  .hx .fit .slip .t { padding-top:5px; font-size:16px }
+  .hx .fit .yes { padding:12px; gap:10px }
+  .hx .fit .yes .r img { width:58px; height:72px }
+  .hx .fit .yes .btn { min-height:42px }
+  .hx .fit .fbar { min-height:32px }
+  .hx .fit .pz { width:32px; height:32px }
+  .hx .fit .bags i { width:26px; height:28px; border-radius:9px }
+  .hx .fit .dots button { height:16px }
+  .hx .fit .sr { padding:8px 20px }
+  .hx .team .agl { font-size:15px; line-height:1.5 }
+  .hx .team .mini { padding:14px 18px; gap:8px; font-size:14px }
+  .hx .team .mini .row img { width:40px; height:40px }
+}
+/* A short laptop window gives the badge's room to the film. */
+@media(min-width:901px) and (max-height:690px) {
+  .hx .fit .bdg { display:none }
+}
+@media(max-width:699px) {
+  .hx .fit .bub { font-size:14px; padding:8px 14px }
+}
+@media(max-width:900px) {
+  .hx .fit h1 { font-size:min(34px,calc((100vw - 48px) / 12.1)) }
+}
+/* A tablet held upright: the scene stays side by side, so the film fits too. */
+@media(min-width:700px) and (max-width:900px) {
+  .hx .fit .sc { grid-template-columns:minmax(0,1fr) minmax(0,1fr); grid-template-rows:none; height:300px }
 }
 
 @media(prefers-reduced-motion:reduce) {

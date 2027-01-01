@@ -20,6 +20,7 @@ import { experimental_useRealtime } from "@ai-sdk/react";
 import { lookUpTopic } from "../../content/guide/topics";
 import { href } from "../../lib/i18n";
 import { REGISTER_URL } from "../../lib/urls";
+import NovaEyes from "../NovaEyes";
 import { sendRequest, requestToolOutput } from "./request";
 
 const COPY = {
@@ -321,7 +322,7 @@ export default function VoiceCall({ ticket, lang, siteLang = lang, onEnded, onCo
           data-state={state}
           style={state === "listening" ? { transform: `scale(${lean}, ${1 + (lean - 1) * 0.6})` } : undefined}
           aria-hidden
-        />
+        ><NovaEyes /></div>
         <div style={{ minWidth: 0 }}>
           <div className="vg-title">Nova</div>
           <div className={`vg-status${bn ? " vg-bn" : ""}`} aria-live="polite">{statusText}</div>

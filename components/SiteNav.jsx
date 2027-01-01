@@ -1,10 +1,10 @@
 "use client";
 
-// Sticky blurred cream bar with the Explore mega-menu.
+// Sticky blurred cream bar with the More mega-menu.
 // Hover-open with 260ms close grace, click toggles (touch), outside-click
 // closes, caret rotates; active page gets the lime underline.
 //
-// Explore is built for a visitor who is still deciding: one column per kind of
+// More is built for a visitor who is still deciding: one column per kind of
 // business (shops, services), then Nova and the rest. Every item says what the
 // owner gets and links to the page section that shows it. The fourth column is
 // a light preview card: before you point at anything it asks which business you
@@ -113,8 +113,9 @@ export default function SiteNav({
 
   const closeT = useRef(null);
   const rootRef = useRef(null);
-  // The phone sheet mirrors the desktop bar: Explore (collapsible, the same
-  // three groups as the mega-menu) → the top-level links → company row, with
+  // The bar is short on purpose (owner, 2027-01-01): Dakio Harmony, templates and
+  // pricing, then More, which holds shops, services, Nova and the rest. The phone
+  // sheet mirrors it: the links → More (collapsible) → company row, with
   // language + Log in + the CTA pinned at the bottom so they never need a scroll.
   const [exploreOpen, setExploreOpen] = useState(false);
   const [barBottom, setBarBottom] = useState(64);
@@ -171,7 +172,7 @@ export default function SiteNav({
     padding: "5px 11px", borderRadius: 99, fontSize: 11.5, fontWeight: 700,
     ...(on ? { background: "#1A1D12", color: "#C6F035" } : { color: "#6B6D60" }),
   });
-  const prodActive = ["store", "store-studio", "grow", "ads", "front-office", "themes", "developers", "switch"].includes(active);
+  const prodActive = ["shops", "services", "nova", "calls", "store", "store-studio", "grow", "ads", "front-office", "themes", "developers", "switch"].includes(active);
 
   const groups = GROUPS.map(g => ({
     ...g,
@@ -228,6 +229,9 @@ export default function SiteNav({
           <svg width="88" height="25" viewBox="31 0 104 29" style={{ color: "#1A1D12" }}><use href="#nv-wm" /></svg>
         </Link>
         <div className="nav-desktop-links" style={{ flex: 1, display: "flex", alignItems: "center", gap: 22, marginLeft: 12 }}>
+          <Link href={L("/harmony")} className="hv-ink" style={link("harmony")}>{c.harmony}</Link>
+          <Link href={L("/templates")} className="hv-ink" style={link("templates")}>{c.templates}</Link>
+          <Link href={L("/pricing")} className="hv-ink" style={link("pricing")}>{c.pricing}</Link>
           <div
             role="button"
             tabIndex={0}
@@ -245,12 +249,6 @@ export default function SiteNav({
             {c.explore}
             <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round" style={{ transition: "transform .18s ease", ...(open ? { transform: "rotate(180deg)" } : {}) }}><path d="M6 9l6 6 6-6" /></svg>
           </div>
-          <Link href={L("/shops")} className="hv-ink" style={link("shops")}>{c.shops}</Link>
-          <Link href={L("/services")} className="hv-ink" style={link("services")}>{c.services}</Link>
-          <Link href={L("/templates")} className="hv-ink" style={link("templates")}>{c.templates}</Link>
-          <Link href={L("/harmony")} className="hv-ink" style={link("harmony")}>{c.harmony}</Link>
-          <Link href={L("/nova")} className="hv-ink" style={link("nova")}>{c.nova}</Link>
-          <Link href={L("/pricing")} className="hv-ink" style={link("pricing")}>{c.pricing}</Link>
         </div>
         <LangSwitch className="nav-lang" />
         <a href={LOGIN_URL} className="nav-login" style={{ fontSize: 14, fontWeight: 600, color: "#1A1D12", ...T.label }}>{c.login}</a>
@@ -279,6 +277,15 @@ export default function SiteNav({
           onClick={e => { if (e.target.closest("a")) setMobileOpen(false); }}
         >
           <div className="nav-m-scroll">
+            {[
+              { key: "harmony", p: "/harmony", label: c.harmony },
+              { key: "templates", p: "/templates", label: c.templates },
+              { key: "pricing", p: "/pricing", label: c.pricing },
+            ].map(r => (
+              <Link key={r.key} href={L(r.p)} className={`nav-m-row${active === r.key ? " is-active" : ""}`} style={T.label}>
+                {r.label}<ArrowIcon size={15} />
+              </Link>
+            ))}
             <button
               type="button"
               className={`nav-m-row${prodActive ? " is-active" : ""}`}
@@ -309,18 +316,6 @@ export default function SiteNav({
                 ))}
               </div>
             ) : null}
-            {[
-              { key: "shops", p: "/shops", label: c.shops },
-              { key: "services", p: "/services", label: c.services },
-              { key: "templates", p: "/templates", label: c.templates },
-              { key: "harmony", p: "/harmony", label: c.harmony },
-              { key: "nova", p: "/nova", label: c.nova },
-              { key: "pricing", p: "/pricing", label: c.pricing },
-            ].map(r => (
-              <Link key={r.key} href={L(r.p)} className={`nav-m-row${active === r.key ? " is-active" : ""}`} style={T.label}>
-                {r.label}<ArrowIcon size={15} />
-              </Link>
-            ))}
             <div className="nav-m-company">
               <span style={T.chip}>{c.company}</span>
               <Link href={L("/about")} style={T.label}>{c.about}</Link>

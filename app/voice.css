@@ -1,8 +1,8 @@
 /* Nova voice guide — the floating "Talk to Nova" button and its call panel
-   (components/voice). Nova is the faceless lime ball from the home hero: the
-   same gradient and glow, no face, and it moves like it is alive — it breathes
-   when idle, leans in with the visitor's voice and squashes and stretches as
-   it talks. */
+   (components/voice). Nova here is the Nova of the Harmony team: the same lime
+   ball, smiling eyes and cheeks (components/NovaEyes.jsx). It moves like it is
+   alive: it breathes and blinks when idle, its eyes follow the pointer, it leans
+   in with the visitor's voice and squashes and stretches as it talks. */
 
 :root {
   --vg-ink: #1A1D12;
@@ -11,7 +11,7 @@
   --vg-cream: #F4F2EA;
   --vg-muted: #A3A693;
   --vg-lime: #C6F035;
-  --vg-orb: radial-gradient(circle at 32% 28%, #F4FFD6 0%, #C6F035 40%, #6FA524 75%, #2E4710 100%);
+  --vg-orb: radial-gradient(circle at 32% 28%, #F4FFD6 0%, #C6F035 38%, #6FA524 70%, #2E4710 100%);
 }
 
 @keyframes vgBreathe { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.06); } }
@@ -60,6 +60,7 @@
   flex: none;
   border-radius: 50%;
   background: var(--vg-orb);
+  container-type: inline-size;
   box-shadow: 0 0 22px rgba(198, 240, 53, 0.35);
   animation: vgBreathe 5s ease-in-out infinite;
   will-change: transform;
@@ -83,6 +84,19 @@
   border-radius: 50%;
   animation: vgHalo 2s ease-out infinite;
 }
+
+/* Nova's face. Sizes are parts of the ball (cqw), as in app/harmony.css. */
+.nv-ball { container-type: inline-size; }
+.nv-eyes { position: absolute; inset: 0; display: block; --nv-k: oklch(0.24 0.05 122); translate: calc((var(--gx) - 40%) * 0.4) calc((var(--gy) - 36%) * 0.35); }
+.nv-eyes i { position: absolute; display: block; }
+.nv-eyes .arc { top: 44%; width: 18%; height: 10.5%; border: solid var(--nv-k); border-width: 5cqw 5cqw 0; border-radius: 999px 999px 0 0; animation: nvBlink 4.6s infinite; }
+.nv-eyes .arc:nth-child(3) { left: 25%; }
+.nv-eyes .arc:nth-child(4) { left: 57%; }
+.nv-eyes .ck { top: 59.5%; width: 17%; height: 9.5%; border-radius: 50%; background: rgba(255, 92, 72, 0.42); filter: blur(1.6cqw); }
+.nv-eyes .ck:nth-child(1) { left: 18.5%; }
+.nv-eyes .ck:nth-child(2) { left: 64.5%; }
+@keyframes nvBlink { 0%, 92%, 100% { transform: scaleY(1); } 96% { transform: scaleY(0.15); } }
+@media (prefers-reduced-motion: reduce) { .nv-eyes .arc { animation: none; } }
 
 /* ---- the call: an orb, a status, what Nova is saying, two buttons ---- */
 .vg-call { width: min(320px, calc(100vw - 32px)); }
@@ -249,10 +263,10 @@
    She bounces in (squash and stretch), glances at the page, then at the
    visitor, and her hello types out as captions beside "Tap to hear". One tap
    anywhere on her or the bubble and she speaks; the bubble becomes the card. */
-@property --gx { syntax: "<percentage>"; inherits: false; initial-value: 32%; }
-@property --gy { syntax: "<percentage>"; inherits: false; initial-value: 28%; }
+/* Where she looks (useGaze): her eyes move, 40% and 36% being straight ahead. */
+@property --gx { syntax: "<percentage>"; inherits: true; initial-value: 40%; }
+@property --gy { syntax: "<percentage>"; inherits: true; initial-value: 36%; }
 .vg-orb.vg-gaze {
-  background: radial-gradient(circle at var(--gx) var(--gy), #F4FFD6 0%, #C6F035 40%, #6FA524 75%, #2E4710 100%);
   transition: --gx 0.45s cubic-bezier(0.3, 0.7, 0.3, 1), --gy 0.45s cubic-bezier(0.3, 0.7, 0.3, 1);
 }
 @keyframes vgDrop {
@@ -317,7 +331,7 @@
 .vg-vn-len { flex: none; font: 600 12px/1 var(--dk-font-sans); font-variant-numeric: tabular-nums; color: var(--vg-muted); }
 
 /* The pointer comes close: she leans in, the voice note lights up. */
-.vg-tz-orb .vg-orb { transition: transform 0.3s cubic-bezier(0.3, 1.6, 0.5, 1), box-shadow 0.3s ease; }
+.vg-tz-orb .vg-orb { transition: transform 0.3s cubic-bezier(0.3, 1.6, 0.5, 1), box-shadow 0.3s ease, --gx 0.45s ease, --gy 0.45s ease; }
 .vg-tz.is-near .vg-tz-orb .vg-orb { animation: none; transform: translate(-4px, -6px) scale(1.14); box-shadow: 0 0 48px rgba(198, 240, 53, 0.75); }
 .vg-tz.is-near .vg-tz-from { color: var(--vg-lime); }
 .vg-tz.is-near .vg-vn { border-color: #5E7322; background: #283014; }

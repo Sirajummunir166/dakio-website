@@ -6,8 +6,8 @@ The full guide, with every part of the app, the shop and service modules, all 35
 
 ## Pages
 
-- [Home](https://dakio.io/): You run the shop, Dakio brings the orders: how Nova and its team take a product to a delivered order.
-- [Dakio Harmony](https://dakio.io/harmony): The team of nine AI Agents (Nova, Sales, Finance, Marketing, Social, Ads, Customer, Stock, Research), what each does and never does, and where the owner's yes is needed.
+- [Home](https://dakio.io/): Just add your products, Dakio brings the orders: how Nova and its team take a product to a delivered order.
+- [Dakio Harmony](https://dakio.io/harmony): The AI team of nine Agents (Nova, Sales, Finance, Marketing, Social, Ads, Customer, Stock, Research), what each does and never does, and where the owner's yes is needed.
 - [For shops](https://dakio.io/shops): Missed messages, fake orders, couriers, repeat buyers, profit, a website and selling without stock, each answered with a real app screen.
 - [For services](https://dakio.io/services): Missed bookings, no shows, the team's day, getting paid, client pages and enquiries, each answered with a real app screen.
 - [Nova](https://dakio.io/nova): Nova is the AI CEO of your business: it answers customers, books clients, takes orders and follows up, inside the limits you set.

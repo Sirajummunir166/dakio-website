@@ -1,5 +1,6 @@
 // Nova — 1:1 port of "Dakio Nova.dc.html", localized.
 
+import NovaEyes from "../../../components/NovaEyes";
 import Link from "next/link";
 import { Nav, Footer } from "../../../components/Chrome";
 import Reveal from "../../../components/Reveal";
@@ -93,7 +94,7 @@ export default async function NovaPage({ params }) {
                 <div style={{ position: "absolute", inset: 38, borderRadius: "50%", border: "1px dashed rgba(198,242,62,0.16)", animation: "orbitccw 44s linear infinite" }} />
                 <div style={{ position: "absolute", inset: 0, borderRadius: "50%", background: "conic-gradient(from 0deg, rgba(198,242,62,0) 0deg, rgba(198,242,62,0) 290deg, rgba(198,242,62,0.5) 348deg, #C6F035 360deg)", animation: "orbitcw 4.2s linear infinite" }} />
                 <div style={{ position: "absolute", inset: 7, borderRadius: "50%", background: "#0F120B" }} />
-                <div style={{ position: "absolute", inset: 100, borderRadius: "50%", background: "radial-gradient(circle at 32% 28%, #F4FFD6 0%, #C6F035 40%, #6FA524 75%, #2E4710 100%)", animation: "breathe 5s ease-in-out infinite", boxShadow: "0 0 70px rgba(198,240,53,0.3)" }} />
+                <div className="nv-ball" style={{ position: "absolute", inset: 100, borderRadius: "50%", background: "radial-gradient(circle at 32% 28%, #F4FFD6 0%, #C6F035 40%, #6FA524 75%, #2E4710 100%)", animation: "breathe 5s ease-in-out infinite", boxShadow: "0 0 70px rgba(198,240,53,0.3)" }}><NovaEyes /></div>
               </div>
               <div className="m-nowrap-off" style={{ position: "absolute", left: "50%", bottom: 0, transform: "translateX(-50%)", fontFamily: MONOFONT, fontSize: 9, letterSpacing: "0.14em", color: "#878B76", whiteSpace: "nowrap", textAlign: "center", width: "100%" }}>{MONO.heroOrbit}</div>
             </div>
@@ -173,7 +174,7 @@ export default async function NovaPage({ params }) {
           <div style={{ borderRadius: 28, background: "#0F120B", padding: 28, color: "#E9EFDC" }}>
             <div style={{ display: "flex", alignItems: "center", gap: 14 }}>
               <div style={{ position: "relative", width: 52, height: 52, flexShrink: 0 }}>
-                <div style={{ position: "absolute", inset: 0, borderRadius: "50%", background: "radial-gradient(circle at 32% 28%, #F4FFD6, #C6F035 45%, #6FA524 90%)", animation: "breathe 3s ease-in-out infinite" }} />
+                <div className="nv-ball" style={{ position: "absolute", inset: 0, borderRadius: "50%", background: "radial-gradient(circle at 32% 28%, #F4FFD6, #C6F035 45%, #6FA524 90%)", animation: "breathe 3s ease-in-out infinite" }}><NovaEyes /></div>
                 <span style={{ position: "absolute", inset: 0, borderRadius: "50%", border: "1px solid rgba(198,242,62,0.6)", animation: "ping 2s ease-out infinite" }} />
               </div>
               <div style={{ flex: 1, minWidth: 0 }}>

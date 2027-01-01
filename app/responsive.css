@@ -37,6 +37,19 @@
   .nav-row > a:first-child { margin-right: auto; }
 }
 
+/* a narrow computer window: the whole menu still fits beside Get started */
+@media (min-width: 901px) and (max-width: 1060px) {
+  .nav-row { padding: 14px 18px !important; gap: 14px !important; }
+  .nav-desktop-links { gap: 12px !important; margin-left: 4px !important; white-space: nowrap; }
+  .nav-desktop-links a, .nav-desktop-links button { font-size: 13px !important; }
+  .nav-login { white-space: nowrap; }
+}
+
+@media (min-width: 901px) and (max-width: 950px) {
+  .nav-row { gap: 9px !important; }
+  .nav-desktop-links { gap: 9px !important; margin-left: 0 !important; }
+}
+
 @media (min-width: 901px) {
   .nav-burger, .nav-mobile-panel { display: none !important; }
 }

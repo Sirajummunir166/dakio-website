@@ -16,14 +16,14 @@ const copy = {
 
   home: {
     meta: {
-      title: "Dakio | You run the shop, Dakio brings the orders",
+      title: "Dakio | Just add your products, Dakio brings the orders",
       description: "Nova and its team make your posts, run your ads and take orders in the chat. No monthly fee: 5% only when an order we brought is delivered. Your website, couriers, stock and accounts are in the same app.",
     },
-    h1: ["You run the shop.", "Dakio brings orders."],
+    h1: ["Just add your products.", "Dakio brings the orders."],
     lead: {
-      ads: "Nova and its team post, run your ads and take orders in the chat.",
-      soon: "Nova and its team post, answer your customers and take orders in the chat.",
-      fee: "No monthly fee. You pay 5% only when an order we brought is delivered.",
+      ads: "We make posts for your products, run your ads, answer your customers' messages and take the orders.",
+      soon: "We make posts for your products, answer your customers' messages and take the orders.",
+      fee: "Dakio is beside you with a full team to grow your business.",
     },
     second: "See the team work",
     under: "No card needed to open",
@@ -103,11 +103,12 @@ const copy = {
 
   harmony: {
     meta: {
-      title: "Dakio Harmony | A team of nine for your shop",
+      title: "Dakio Harmony | The AI team for your shop",
       description: "Nova, Sales, Finance, Marketing, Social, Ads, Customer, Stock and Research. See what each one does, what it never does, and where your yes is needed.",
     },
-    h1: ["A team of nine,", "for your shop"],
-    lead: "Click a face. See what it does, and what it never does.",
+    badge: "Nine Agents, in harmony",
+    h1: ["Your AI team,", "Dakio Harmony"],
+    lead: "Nova in front, and eight more beside it. One makes posts, one runs ads, one keeps the accounts. Click a face to see what each one does.",
     never: "Never does",
     agents: {
       nova: { h: "You only talk to Nova", does: ["Listens to you and shares out the work", "Answers chats and takes orders", "Tells you at day's end what is done and what is left"], never: "Spends more credits than you gave it", art: { me: "I want 8 orders this week", nova: ["All right. Last week brought 5. I asked Sales to pick the products.", "Two posts need your yes."] } },
@@ -168,7 +169,7 @@ const copy = {
       name: "Start",
       price: "No monthly fee",
       sub: "5% of the product price when an order we brought is delivered. No orders, no fee.",
-      items: ["Your own website, inbox, couriers and accounts", "The whole Harmony team", "{credits} free credits to begin", "Posts, ad drafts and chat replies free up to a limit", "Buy credits for extra designs, {packQty} for {packPrice}"],
+      items: ["Your own website, inbox, couriers and accounts", "Dakio Harmony, the whole AI team", "{credits} free credits to begin", "Posts, ad drafts and chat replies free up to a limit", "Buy credits for extra designs, {packQty} for {packPrice}"],
     },
     business: {
       name: "Business",

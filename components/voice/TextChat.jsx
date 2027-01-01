@@ -14,6 +14,7 @@ import { useRouter } from "next/navigation";
 import { useChat } from "@ai-sdk/react";
 import { DefaultChatTransport, lastAssistantMessageIsCompleteWithToolCalls } from "ai";
 import { href } from "../../lib/i18n";
+import NovaEyes from "../NovaEyes";
 import { sendRequest, requestToolOutput } from "./request";
 import { REGISTER_URL } from "../../lib/urls";
 
@@ -183,7 +184,7 @@ export default function TextChat({ ticket, lang, siteLang = lang, onEnded }) {
   return (
     <div className="vg-panel" role="dialog" aria-label="Nova">
       <div className="vg-head">
-        <div className="vg-orb" data-state={busy ? "speaking" : "idle-call"} style={{ width: 44, height: 44 }} aria-hidden />
+        <div className="vg-orb" data-state={busy ? "speaking" : "idle-call"} style={{ width: 44, height: 44 }} aria-hidden><NovaEyes /></div>
         <div>
           <div className="vg-title">Nova</div>
           <div className={`vg-status${bn ? " vg-bn" : ""}`} aria-live="polite">{ended ? copy.ended : busy ? copy.thinking : copy.ready}</div>

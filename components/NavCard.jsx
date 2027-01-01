@@ -1,4 +1,4 @@
-// The Explore menu's fourth column (SiteNav).
+// The More menu's fourth column (SiteNav).
 //
 // Before the visitor points at anything it asks which business they run and
 // sends them to /shops or /services, with the inbox page as the third way in. On hover of a menu row it shows that row's real app screen (public/app)

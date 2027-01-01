@@ -15,8 +15,8 @@ export const MONO_LABELS = {
 
 const chrome = {
   nav: {
-    explore: "Explore",
-    harmony: "Harmony",
+    explore: "More",
+    harmony: "Dakio Harmony",
     nova: "Nova",
     switch: "Switch to Dakio",
     shops: "For shops",
@@ -31,7 +31,7 @@ const chrome = {
     toEnglish: "Switch language to English",
     openMenu: "Open menu",
     closeMenu: "Close menu",
-    // The Explore menu: one group per kind of business, then Nova and the rest.
+    // The More menu: one group per kind of business, then Nova and the rest.
     // Each item names what the owner gets, in the words they would use; `note`
     // is the one line under its screenshot in the preview card.
     groups: {
@@ -87,7 +87,7 @@ const chrome = {
   footer: {
     tagline: "Your whole business in one app, with Nova as your AI CEO.",
     product: {
-      harmony: "Dakio Harmony, your team",
+      harmony: "Dakio Harmony, your AI team",
       nova: "Nova, your AI CEO",
       store: "The Complete Store",
       studio: "Store Studio",

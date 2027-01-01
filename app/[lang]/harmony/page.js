@@ -23,8 +23,8 @@ export default async function HarmonyPage({ params }) {
   const c = harmonyCopy(lang), x = c.harmony;
   return (
     <Page lang={lang} route={ROUTE} active="harmony">
-      <section className="hero dark"><div className="w">
-        <div className="htop"><div><div className="bdg"><i />{c.badge}</div><h1>{x.h1[0]}<br /><span className="lime">{x.h1[1]}</span></h1></div><div className="act"><p className="lead">{x.lead}</p></div></div>
+      <section className="hero fit team dark"><div className="w">
+        <div className="htop"><div><div className="bdg"><i />{x.badge}</div><h1>{x.h1[0]}<br /><span className="lime">{x.h1[1]}</span></h1></div><div className="act"><p className="lead">{x.lead}</p></div></div>
         <Agents lang={lang} copy={c} />
       </div></section>
 

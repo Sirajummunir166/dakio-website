@@ -17,12 +17,12 @@ export const OG_KICKER = "DAKIO · ONE APP TO RUN YOUR BUSINESS";
 
 const CLAIMS = {
   "/": {
-    en: "You run the shop. Dakio brings the orders.",
-    bn: "আপনি পণ্য সামলান। অর্ডার এনে দেবে Dakio।",
+    en: "Just add your products. Dakio brings the orders.",
+    bn: "আপনি শুধু পণ্য অ্যাড করুন। অর্ডার এনে দেবে Dakio।",
   },
   "/harmony": {
-    en: "A team of nine, for your shop.",
-    bn: "নয়জনের একটা টিম, আপনার দোকানের জন্য।",
+    en: "Your AI team, Dakio Harmony.",
+    bn: "আপনার AI টিম, Dakio Harmony।",
   },
   "/shops": {
     en: "Run your online shop from one app.",

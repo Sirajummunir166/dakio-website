@@ -22,6 +22,7 @@ import { usePathname } from "next/navigation";
 import { LEGAL_PATHS, isEnglishOnlyPath } from "../../lib/i18n";
 import { initBot } from "../../lib/botid";
 import GREET from "./greetings.json";
+import NovaEyes from "../NovaEyes";
 import { play, canPlay, SOUNDS } from "../../lib/sound";
 
 export const VOICE_COPY = {
@@ -100,8 +101,7 @@ function greetingFor(pathname) {
 }
 
 /**
- * Nova's gaze: her highlight (the faceless ball's only "eye") moves through two
- * CSS variables. On arrival she glances at the page, then at the visitor; after
+ * Nova's gaze: her eyes (NovaEyes) move through two CSS variables. On arrival she glances at the page, then at the visitor; after
  * that it follows the pointer. Phones and reduced motion keep her still.
  */
 function useGaze(active, intro) {
@@ -375,7 +375,7 @@ export default function VoiceGuide({ lang = "en" }) {
       ) : phase === "refused" ? (
         <div className="vg-panel" role="dialog" aria-label={copy.refusedTitle}>
           <div className="vg-head">
-            <div className="vg-orb" style={{ width: 40, height: 40 }} aria-hidden />
+            <div className="vg-orb" style={{ width: 40, height: 40 }} aria-hidden><NovaEyes /></div>
             <div className={`vg-title${bn ? " vg-bn" : ""}`}>{copy.refusedTitle}</div>
             <button type="button" className="vg-close-x" style={{ marginLeft: "auto" }} onClick={() => setPhase("idle")} aria-label={copy.close}>×</button>
           </div>
@@ -392,7 +392,7 @@ export default function VoiceGuide({ lang = "en" }) {
       ) : welcome && phase === "idle" ? (
         <div className="vg-panel vg-welcome" role="dialog" aria-label={copy.hello}>
           <div className="vg-head">
-            <button type="button" className="vg-orb vg-orb-btn" data-state={hearing === "playing" ? "speaking" : undefined} style={{ width: 44, height: 44 }} onClick={hearing === "playing" ? hush : hear} disabled={hearing !== "ready" && hearing !== "playing"} aria-label={hearing === "playing" ? copy.stop : copy.hear} />
+            <button type="button" className="vg-orb vg-orb-btn" data-state={hearing === "playing" ? "speaking" : undefined} style={{ width: 44, height: 44 }} onClick={hearing === "playing" ? hush : hear} disabled={hearing !== "ready" && hearing !== "playing"} aria-label={hearing === "playing" ? copy.stop : copy.hear}><NovaEyes /></button>
             <div className={`vg-title${bn ? " vg-bn" : ""}`}>{copy.hello}</div>
             <button type="button" className="vg-close-x" style={{ marginLeft: "auto", alignSelf: "flex-start" }} onClick={() => { setWelcome(false); track("voice_welcome_closed"); }} aria-label={copy.close}>×</button>
           </div>
@@ -452,7 +452,7 @@ export default function VoiceGuide({ lang = "en" }) {
             <button type="button" className="vg-tz-x" onClick={closeTeaser} aria-label={copy.close}>×</button>
           </div>
           <button type="button" className="vg-tz-orb" onClick={tapTeaser} aria-label={copy.play}>
-            <span ref={teaserGaze} className="vg-orb vg-gaze" aria-hidden />
+            <span ref={teaserGaze} className="vg-orb vg-gaze" aria-hidden><NovaEyes /></span>
           </button>
         </div>
       ) : (
@@ -467,7 +467,7 @@ export default function VoiceGuide({ lang = "en" }) {
           aria-label={mode === "text" ? copy.launchText : copy.launchBoth}
           title={copy.note}
         >
-          <span ref={launchGaze} className="vg-orb vg-gaze" data-state={phase === "opening" ? "connecting" : undefined} aria-hidden />
+          <span ref={launchGaze} className="vg-orb vg-gaze" data-state={phase === "opening" ? "connecting" : undefined} aria-hidden><NovaEyes /></span>
           <span className={bn ? "vg-launch-bn" : undefined}>{phase === "opening" ? copy.opening : mode === "text" ? copy.launchText : copy.launchBoth}</span>
         </button>
       )}
